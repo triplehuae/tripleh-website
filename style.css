@@ -1,1 +1,25 @@
 :root{--navy:#071f4d;--blue:#1269c7;--sky:#42b6ef;--ink:#17243a;--light:#f5f9ff;--green:#119c5c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}header{position:sticky;top:0;z-index:20;background:#fffffff5;border-bottom:1px solid #dce8f6;backdrop-filter:blur(8px)}.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:58px;height:58px;object-fit:contain}.brand strong{display:block;font-size:24px;line-height:1;color:var(--navy)}.brand small{font-weight:800;letter-spacing:2px;color:var(--blue)}nav{display:flex;gap:20px;align-items:center}nav a{font-size:14px;font-weight:800;color:#294361}nav a:hover,nav a.active{color:var(--blue)}.btn{display:inline-block;padding:12px 18px;border-radius:13px;font-weight:800}.wa{background:var(--green);color:#fff}.hero{padding:82px 0;background:linear-gradient(135deg,#061a43,#0a579f 55%,#2aaee9);color:white}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.pill{display:inline-block;padding:7px 13px;border-radius:99px;background:#ffffff1d;font-weight:800}.hero h1,.pagehero h1{font-size:56px;line-height:1.04;margin:18px 0}.hero p,.pagehero p{font-size:19px;color:#e5f3ff}.panel{background:#ffffff12;border:1px solid #ffffff35;border-radius:24px;padding:28px}.panel h2{margin-top:0}.tick{margin:12px 0}.tick:before{content:'✓';font-weight:900;color:#93ddff;margin-right:10px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.white{background:#fff;color:var(--navy)}.outline{border:1px solid #ffffff6e;color:#fff}.section{padding:70px 0}.section.whitebg{background:#fff}.eyebrow{text-transform:uppercase;color:var(--blue);font-weight:900;letter-spacing:2px}.section h2{font-size:38px;color:var(--navy);line-height:1.15;margin:8px 0 25px}.center{text-align:center}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border:1px solid #dce9f7;border-radius:22px;padding:27px;box-shadow:0 9px 26px #152d4d0c}.card h3{color:var(--navy);font-size:22px;margin:10px 0}.card ul{padding-left:20px}.pagehero{padding:62px 0;background:linear-gradient(135deg,var(--navy),#0b65b5);color:white}.pagehero h1{font-size:48px}.split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.feature{padding:22px;border-left:4px solid var(--blue);background:#fff;border-radius:0 16px 16px 0;margin-bottom:16px}.feature h3{margin:0 0 6px;color:var(--navy)}.cta{background:var(--navy);color:#fff;border-radius:26px;padding:40px}.cta h2{color:#fff;margin-top:0}.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.contactgrid a{padding:16px;background:#ffffff12;border-radius:14px;font-weight:800}.contactgrid .wa{background:var(--green)}footer{padding:32px 20px;text-align:center;color:#64748b;border-top:1px solid #e0e8f0}footer strong{color:var(--navy)}.fine{font-size:12px;max-width:760px;margin:10px auto}.mobile{display:none}@media(max-width:900px){nav{display:none}.hero-grid,.cards,.split,.contactgrid{grid-template-columns:1fr}.hero h1,.pagehero h1{font-size:40px}.section h2{font-size:31px}.nav>.wa{font-size:12px;padding:10px}.brand strong{font-size:19px}.brand small{font-size:10px}.hero{padding:58px 0}}
+/* Triple H Homepage - Four Service Cards */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.services .card {
+    background: #ffffff;
+    border: 1px solid #d7e5f5;
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 700px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
