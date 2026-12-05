@@ -1,26 +1,447 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triple H Consultancy LLC | UAE Business Setup & HR Consultancy</title><meta name="description" content="UAE business setup, trade licence support and HR consultancy from Triple H Consultancy LLC."><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap nav"><a class="brand" href="index.html"><img src="logo.png" alt="Triple H Consultancy LLC logo"><div><strong>TRIPLE H</strong><small>CONSULTANCY LLC</small></div></a><nav><a class="active" href="index.html">Home</a><a href="business-setup.html">Business Setup</a><a href="hr-consultancy.html">HR Consultancy</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></nav><a class="btn wa" href="https://wa.me/971524855101">WhatsApp</a></div></header>
-<main><section class="hero"><div class="wrap hero-grid"><div><span class="pill">UAE Business Setup & HR Consultancy</span><h1>Your Business Tomorrow Starts Today</h1><p>Practical support for UAE trade licensing, new entity setup and day-to-day HR operations, with compliance considerations built into the process.</p><div class="actions"><a class="btn white" href="business-setup.html">Explore Business Setup</a><a class="btn outline" href="https://wa.me/971524855101">Get Started</a></div></div><div class="panel"><h2>Why Triple H?</h2><div class="tick">Straightforward business setup support</div><div class="tick">End-to-end new entity coordination</div><div class="tick">HR setup and operational support</div><div class="tick">Focus on clear processes and compliance</div></div></div></section>
-<section class="promo-video" style="text-align:center; padding:40px 20px; background:#f5f8fc;">
-  <h2>Discover Triple H Consultancy</h2>
-  <p>Your Trusted Partner for Business Setup & HR Solutions in UAE</p>
+<!DOCTYPE html>
+<html lang="en">
 
-  <video controls playsinline preload="metadata"
-         style="width:100%; max-width:850px; border-radius:12px;">
-    <source src="TripleH%20Promo.mp4" type="video/mp4">
-    Your browser does not support video playback.
-  </video>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Triple H Consultancy LLC | Business Setup, HR & PRO Services UAE</title>
+
+<meta name="description"
+content="Triple H Consultancy LLC provides business setup, HR consultancy, PRO services and corporate compliance support in the UAE.">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+color: #17365d;
+background: #ffffff;
+}
+
+header {
+background: #ffffff;
+padding: 15px 5%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+.logo {
+width: 130px;
+max-width: 100%;
+height: auto;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 18px;
+}
+
+nav a {
+text-decoration: none;
+color: #17365d;
+font-weight: bold;
+}
+
+nav a:hover {
+color: #0077cc;
+}
+
+.hero {
+background: linear-gradient(135deg, #063b78, #0878c9);
+color: white;
+text-align: center;
+padding: 80px 20px;
+}
+
+.hero h1 {
+font-size: clamp(30px, 5vw, 46px);
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 19px;
+line-height: 1.6;
+}
+
+.btn {
+display: inline-block;
+background: #ffffff;
+color: #063b78;
+padding: 14px 28px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+margin-top: 20px;
+}
+
+.section {
+padding: 60px 6%;
+text-align: center;
+}
+
+.section h2 {
+font-size: 32px;
+color: #063b78;
+margin-bottom: 35px;
+}
+
+.promo-video {
+background: #f5f8fc;
+text-align: center;
+padding: 50px 20px;
+}
+
+.promo-video h2 {
+color: #063b78;
+font-size: 30px;
+}
+
+.promo-video video {
+width: 100%;
+max-width: 850px;
+height: auto;
+border-radius: 12px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.services {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 25px;
+max-width: 1200px;
+margin: auto;
+}
+
+.card {
+background: #ffffff;
+padding: 30px 25px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+border-top: 5px solid #0878c9;
+text-align: left;
+}
+
+.card h3 {
+color: #063b78;
+font-size: 22px;
+}
+
+.card p {
+line-height: 1.7;
+color: #444444;
+}
+
+.contact {
+background: #f0f6fc;
+}
+
+.contact a {
+color: #063b78;
+}
+
+footer {
+background: #063b78;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+.whatsapp {
+position: fixed;
+bottom: 85px;
+left: 20px;
+background: #25D366;
+color: white;
+padding: 13px 18px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+z-index: 1000;
+}
+
+@media(max-width: 600px) {
+
+header {
+justify-content: center;
+text-align: center;
+}
+
+nav {
+justify-content: center;
+gap: 12px;
+}
+
+.hero {
+padding: 55px 20px;
+}
+
+.section {
+padding: 40px 20px;
+}
+
+.whatsapp {
+bottom: 20px;
+left: 12px;
+font-size: 13px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<a href="index.html">
+<img src="logo.png"
+alt="Triple H Consultancy LLC Logo"
+class="logo">
+</a>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="business-setup.html">Business Setup</a>
+<a href="hr-consultancy.html">HR Consultancy</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+
+</header>
+
+
+<!-- HOMEPAGE BANNER -->
+
+<section class="hero">
+
+<h1>Your Business Tomorrow Starts Today</h1>
+
+<p>
+Your Trusted Partner for Business Setup,
+HR Consultancy, PRO Services and Corporate Support in the UAE.
+</p>
+
+<a href="contact.html" class="btn">
+Get in Touch
+</a>
+
 </section>
-<section class="section"><div class="wrap center"><div class="eyebrow">Our Services</div><h2>Support from setup to everyday operations</h2><div class="cards"><article class="card"><h3>Business Setup</h3><p>Trade licence assistance, Abu Dhabi TAJER support, visa-package guidance and end-to-end setup coordination.</p><a class="btn" style="color:#1269c7" href="business-setup.html">View services →</a></article><article class="card"><h3>HR Consultancy</h3><p>HR function setup, policies, onboarding, offboarding, payroll processes, leave administration and employee documentation.</p><a class="btn" style="color:#1269c7" href="hr-consultancy.html">View services →</a></article><article class="card"><h3>Compliance Support</h3><p>Practical HR documentation, policy reviews and support aligning HR processes with applicable UAE requirements.</p><a class="btn" style="color:#1269c7" href="hr-consultancy.html">Learn more →</a></article></div></div></section>
+
+
+<!-- PROMOTIONAL VIDEO -->
+
+<section class="promo-video">
+
+<h2>Discover Triple H Consultancy</h2>
+
+<p>
+Supporting Your Business Journey in the UAE
+</p>
+
+<video controls playsinline preload="metadata">
+
+<source
+src="TripleH%20Promo.mp4"
+type="video/mp4">
+
+Your browser does not support video playback.
+
+</video>
+
+</section>
+
+
+<!-- OUR SERVICES -->
+
+<section class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+
+<!-- BUSINESS SETUP -->
+
 <div class="card">
-  <h3>PRO Services</h3>
-  <p>
-    Professional assistance with UAE government
-    documentation, employment visas, Emirates ID,
-    labour and immigration procedures, trade licence
-    renewals, and corporate administrative services.
-  </p>
+
+<h3>🏢 Business Setup</h3>
+
+<p>
+End-to-end assistance with UAE mainland
+and free zone company formation,
+trade licence applications,
+business registration and
+corporate documentation.
+</p>
+
 </div>
-  <section class="section whitebg"><div class="wrap cta"><h2>Ready to discuss your UAE business?</h2><p>Speak with Triple H Consultancy LLC about business setup or HR consultancy requirements.</p><div class="contactgrid"><a href="tel:+971524855101">☎ 0524855101</a><a href="mailto:tripleh@triplehuae.ae">✉ tripleh@triplehuae.ae</a><a class="wa" href="https://wa.me/971524855101">WhatsApp Us</a></div></div></section></main>
-<footer><strong>Triple H Consultancy LLC</strong><div>UAE Business Setup & HR Consultancy</div><div class="fine">Services are subject to licensed activities, eligibility and relevant authority approvals. HR consultancy support does not replace advice from a licensed legal professional.</div></footer></body></html>
-<script src="Download%20Triple%20H%20Smart%20Assistant.js" defer></script>
+
+
+<!-- HR CONSULTANCY -->
+
+<div class="card">
+
+<h3>👥 HR Consultancy</h3>
+
+<p>
+Professional HR consultancy,
+recruitment and staffing support,
+employee onboarding,
+payroll administration,
+HR documentation and
+workforce management solutions.
+</p>
+
+</div>
+
+
+<!-- COMPLIANCE SUPPORT -->
+
+<div class="card">
+
+<h3>📋 Compliance Support</h3>
+
+<p>
+Corporate compliance coordination,
+business documentation,
+licence renewals,
+administrative support and
+assistance with regulatory procedures.
+</p>
+
+</div>
+
+
+<!-- PRO SERVICES -->
+
+<div class="card">
+
+<h3>🛂 PRO Services</h3>
+
+<p>
+Professional assistance with UAE
+government documentation,
+employment visa processing coordination,
+Emirates ID applications,
+labour and immigration procedures,
+trade licence renewals,
+establishment card assistance
+and corporate administrative services.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="section" style="background:#f5f8fc;">
+
+<h2>Why Choose Triple H?</h2>
+
+<p>
+We provide practical, personalized
+business consultancy solutions
+to help entrepreneurs and companies
+establish and manage their operations
+in the UAE.
+</p>
+
+<p>
+Our focus is on professional service,
+clear communication and
+end-to-end customer assistance.
+</p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact">
+
+<h2>Contact Triple H Consultancy LLC</h2>
+
+<p>
+<strong>Phone:</strong>
+<a href="tel:+971524855101">
++971 52 485 5101
+</a>
+</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:tripleh@triplehuae.ae">
+tripleh@triplehuae.ae
+</a>
+</p>
+
+<a
+href="https://wa.me/971524855101"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+style="background:#25D366;color:white;">
+
+Chat on WhatsApp
+
+</a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Triple H Consultancy LLC.
+All Rights Reserved.
+</p>
+
+<p>
+Business Setup | HR Consultancy |
+PRO Services | Corporate Support
+</p>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+href="https://wa.me/971524855101"
+class="whatsapp"
+target="_blank"
+rel="noopener noreferrer">
+
+WhatsApp Us
+
+</a>
+
+
+<!-- TRIPLE H SMART ASSISTANT -->
+
+<script
+src="Download%20Triple%20H%20Smart%20Assistant.js"
+defer>
